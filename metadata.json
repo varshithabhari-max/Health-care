@@ -1,0 +1,6 @@
+{
+  "name": "HealthVerity",
+  "description": "Health claim contradiction detection engine comparing 2-6 documents with structured claim extraction, semantic matching, NLI rules, context filtering, and exact quotation verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
